@@ -1,0 +1,17 @@
+{
+  "id": "patient_002",
+  "name": "Priya Nair",
+  "age": 42,
+  "symptoms": ["fatigue", "mild breathlessness", "pale skin"],
+  "lab_values": {
+    "troponin": 0.05,
+    "wbc": 3.8,
+    "hemoglobin": 9.5,
+    "potassium": 5.6,
+    "sodium": 133.0,
+    "glucose": 190.0,
+    "creatinine": 1.6
+  },
+  "medications": ["amlodipine", "metformin"],
+  "notes": "Middle-aged female, hypertensive, mild anaemia on routine checkup"
+}

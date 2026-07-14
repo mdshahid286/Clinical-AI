@@ -1,0 +1,17 @@
+{
+  "id": "patient_001",
+  "name": "Arjun Sharma",
+  "age": 58,
+  "symptoms": ["chest pain", "shortness of breath", "sweating"],
+  "lab_values": {
+    "troponin": 0.15,
+    "wbc": 1.6,
+    "hemoglobin": 6.5,
+    "potassium": 6.2,
+    "sodium": 122.0,
+    "glucose": 420.0,
+    "creatinine": 3.5
+  },
+  "medications": ["metformin", "atorvastatin", "lisinopril"],
+  "notes": "Elderly male, diabetic, presented with acute chest pain"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "patient_003",
+  "name": "Ravi Menon",
+  "age": 65,
+  "symptoms": ["mild dizziness", "occasional headache"],
+  "lab_values": {
+    "troponin": 0.01,
+    "wbc": 6.2,
+    "hemoglobin": 13.5,
+    "potassium": 4.1,
+    "sodium": 139.0,
+    "glucose": 95.0,
+    "creatinine": 1.0
+  },
+  "medications": ["warfarin", "aspirin", "lisinopril"],
+  "notes": "Elderly male, post-cardiac surgery, on anticoagulation therapy"
+}

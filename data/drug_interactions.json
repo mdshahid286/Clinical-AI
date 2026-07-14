@@ -1,0 +1,47 @@
+{
+  "source": "Curated from FDA drug labels and clinical literature. For educational purposes only.",
+  "interactions": [
+    {
+      "drug_1": "warfarin",
+      "drug_2": "aspirin",
+      "severity": "HIGH",
+      "description": "Aspirin increases bleeding risk when combined with warfarin by inhibiting platelet aggregation and affecting hemostasis.",
+      "source": "FDA warfarin label - Section 7.3"
+    },
+    {
+      "drug_1": "warfarin",
+      "drug_2": "ibuprofen",
+      "severity": "HIGH",
+      "description": "NSAIDs like ibuprofen increase bleeding risk with warfarin and may cause GI bleeding.",
+      "source": "FDA warfarin label - Section 7.3"
+    },
+    {
+      "drug_1": "metformin",
+      "drug_2": "contrast_dye",
+      "severity": "HIGH",
+      "description": "Metformin should be withheld before and after iodinated contrast procedures due to risk of acute kidney injury.",
+      "source": "FDA metformin label - Section 5.1"
+    },
+    {
+      "drug_1": "lisinopril",
+      "drug_2": "potassium",
+      "severity": "MODERATE",
+      "description": "ACE inhibitors like lisinopril can raise potassium levels. Combining with potassium supplements risks hyperkalemia.",
+      "source": "FDA lisinopril label - Section 7.1"
+    },
+    {
+      "drug_1": "atorvastatin",
+      "drug_2": "clarithromycin",
+      "severity": "HIGH",
+      "description": "Clarithromycin inhibits CYP3A4, raising atorvastatin levels and increasing risk of myopathy and rhabdomyolysis.",
+      "source": "FDA atorvastatin label - Section 7.1"
+    },
+    {
+      "drug_1": "amlodipine",
+      "drug_2": "simvastatin",
+      "severity": "MODERATE",
+      "description": "Amlodipine increases simvastatin exposure, raising risk of myopathy.",
+      "source": "FDA simvastatin label - Section 7.2"
+    }
+  ]
+}
